@@ -8,7 +8,7 @@
 </p>
 -->
 
-I'm an aspiring **Data Analyst / Business Analyst** pursuing a **Master of Management in Analytics (MMA)** at **McGill University**, with a background in **Psychology and Economics**. I'm experienced in data analysis, process automation, and turning data into actionable insights. I work mostly in **Python, Excel, and SQL** for data analysis, ETL, and data querying.
+I'm currently pursuing a **Master of Management in Analytics (MMA)** at **McGill University**, after earning a double major in **Economics and Psychology** at the **University of Toronto**. Across several internships, I've worked through the full analytics workflow, from cleaning raw data to statistical modeling and visualization, and contributed to the development of an AI data agent. I work mainly in **SQL, Python, and R**, and I'm highly proficient in Excel and the rest of the Microsoft Office suite.
 
 <br/>
 
@@ -27,25 +27,52 @@ I'm an aspiring **Data Analyst / Business Analyst** pursuing a **Master of Manag
 
 <br clear="right"/>
 
+### 🔍 Industries of Interest
+
+I'm looking for data analytics roles in the following industries:
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎮 Gaming</h4>
+      <p>Player behavior, retention, and monetization analytics that shape game design and live operations.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📈 Finance</h4>
+      <p>Financial and market data analysis that supports investment, performance, and risk decisions.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏦 Banking</h4>
+      <p>Customer, credit risk, and operational analytics that help banks serve clients and manage risk.</p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ### 🛠️ Languages and Tools
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Excel / VBA" title="Excel / VBA" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/tableau-software.png" alt="Tableau" title="Tableau" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" alt="Photoshop" title="Photoshop" width="40" height="40"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
+    <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" title="GitHub" width="40" height="40"/>
+  </picture>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/>
 </p>
 
 <br/>
-
-### 🐍 Contribution Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanjieGu20/YanjieGu20/output/github-snake-dark.svg" />
