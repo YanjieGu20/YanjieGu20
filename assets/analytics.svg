@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380" role="img" aria-label="Data analytics dashboard illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe3e8"/>
+      <stop offset="1" stop-color="#c9cfd6"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2a3c"/>
+      <stop offset="1" stop-color="#16202f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1f2a3c" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="420" height="380" rx="8" fill="url(#bg)"/>
+  <ellipse cx="210" cy="318" rx="170" ry="34" fill="#b4bcc6"/>
+
+  <!-- monitor -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="60" width="270" height="180" rx="10" fill="#2b3a52"/>
+    <rect x="80" y="70" width="250" height="160" rx="5" fill="url(#screen)"/>
+  </g>
+  <rect x="190" y="240" width="30" height="40" fill="#2b3a52"/>
+  <rect x="150" y="276" width="110" height="12" rx="6" fill="#2b3a52"/>
+
+  <!-- dashboard header -->
+  <rect x="92" y="82" width="70" height="7" rx="3.5" fill="#c9a86a"/>
+  <rect x="92" y="95" width="44" height="5" rx="2.5" fill="#55657e"/>
+  <circle cx="312" cy="87" r="4" fill="#55657e"/>
+  <circle cx="300" cy="87" r="4" fill="#55657e"/>
+
+  <!-- bar chart -->
+  <rect x="92" y="110" width="118" height="108" rx="4" fill="#24324a"/>
+  <g fill="#4f8fd8">
+    <rect x="104" y="170" width="14" height="38" rx="2"/>
+    <rect x="124" y="150" width="14" height="58" rx="2"/>
+    <rect x="144" y="160" width="14" height="48" rx="2"/>
+    <rect x="164" y="132" width="14" height="76" rx="2" fill="#c9a86a"/>
+    <rect x="184" y="144" width="14" height="64" rx="2"/>
+  </g>
+  <line x1="100" y1="208.5" x2="202" y2="208.5" stroke="#55657e"/>
+
+  <!-- line chart -->
+  <rect x="218" y="110" width="100" height="52" rx="4" fill="#24324a"/>
+  <polyline points="226,150 242,138 258,144 274,126 290,132 308,118" fill="none" stroke="#5cc8a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="308" cy="118" r="3" fill="#5cc8a1"/>
+
+  <!-- donut -->
+  <rect x="218" y="168" width="100" height="50" rx="4" fill="#24324a"/>
+  <circle cx="242" cy="193" r="15" fill="none" stroke="#55657e" stroke-width="7"/>
+  <circle cx="242" cy="193" r="15" fill="none" stroke="#c9a86a" stroke-width="7" stroke-dasharray="60 94.2" transform="rotate(-90 242 193)"/>
+  <rect x="266" y="184" width="40" height="5" rx="2.5" fill="#55657e"/>
+  <rect x="266" y="196" width="28" height="5" rx="2.5" fill="#55657e"/>
+
+  <!-- floating tool chips -->
+  <g filter="url(#shadow)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="22" y="96" width="56" height="34" rx="8" fill="#ffffff"/>
+    <text x="50" y="118" font-size="14" fill="#2b3a52">SQL</text>
+
+    <rect x="332" y="44" width="62" height="34" rx="8" fill="#ffffff"/>
+    <text x="363" y="66" font-size="14" fill="#3776ab">Python</text>
+
+    <rect x="340" y="150" width="56" height="34" rx="8" fill="#ffffff"/>
+    <text x="368" y="172" font-size="14" fill="#1d6f42">Excel</text>
+
+    <rect x="16" y="196" width="68" height="34" rx="8" fill="#ffffff"/>
+    <text x="50" y="218" font-size="14" fill="#e97627">Tableau</text>
+  </g>
+
+  <!-- keyboard -->
+  <rect x="130" y="300" width="150" height="16" rx="4" fill="#3a4a63"/>
+  <g fill="#55657e">
+    <rect x="138" y="304" width="134" height="3" rx="1.5"/>
+    <rect x="138" y="309" width="134" height="3" rx="1.5"/>
+  </g>
+</svg>
